@@ -1,0 +1,23 @@
+{
+  "name": "qwen4-35b-a3b-64k-ppr",
+  "description": "Qwen4 35B-A3B no-ple + PLE shard, PPR /app0 models, 64k q4_0 KV, MTP2 draft, PRERECORD on",
+  "target_title": "PPSA99578",
+  "ps5lm_zh_commit": "b0f0122",
+  "models": [
+    {
+      "path": "/app0/models/Qwen4-35B-A3B-uncensored-IQ2_XXS-no-ple.gguf",
+      "bytes": 12170842784
+    },
+    {
+      "path": "/app0/models/ple-Qwen4-35B-A3B-uncensored-Q4_0.gguf",
+      "bytes": 11520261440
+    }
+  ],
+  "context": 65536,
+  "kv_cache": "q4_0",
+  "env": [
+    "LLAMA_STREAM_ROWS=1",
+    "GGML_VK_PRERECORD=1"
+  ],
+  "notes": "Models are not included. /data/PS5LM is shared with the normal PPSA99575 build; apply this profile only when booting the PPR PPSA99578 package."
+}

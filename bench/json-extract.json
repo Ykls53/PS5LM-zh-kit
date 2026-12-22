@@ -1,0 +1,11 @@
+{
+  "model": "/app0/models/Qwen4-35B-A3B-uncensored-IQ2_XXS-no-ple.gguf",
+  "messages": [
+    {"role": "user", "content": "你是数据抽取助手。请把下面的会议记录整理成 JSON 数组，只输出 JSON，不要解释，不要 markdown 代码块。每条包含 date、owner、task、priority、status 五个字段，priority 只能是 high/medium/low，status 只能是 todo/doing/done。\n\n会议记录：\n12月20日，张伟负责完成PS5内存池压测，优先级高，进行中。\n12月21日，李娜负责整理PPR打包文档并提交到仓库，优先级中，待办。\n12月22日，王强负责验证APR硬件读取日志，优先级高，已完成。\n12月23日，赵敏负责检查中文界面字体显示，优先级低，待办。\n12月24日，陈杰负责对比64k和8k上下文速度，优先级中，进行中。\n12月25日，刘洋负责准备开源发布说明，优先级中，待办。\n12月26日，孙丽负责回归测试启动流程，优先级高，待办。\n12月27日，周涛负责更新桌面归档文档，优先级低，已完成。"}
+  ],
+  "max_tokens": 420,
+  "temperature": 0,
+  "top_p": 1,
+  "stream": false,
+  "chat_template_kwargs": {"enable_thinking": false}
+}

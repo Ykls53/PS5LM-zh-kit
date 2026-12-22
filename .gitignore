@@ -1,0 +1,16 @@
+*.pkg
+*.gguf
+*.elf
+*.prx
+*.pem
+*.hex
+modulus*
+*tachen*cookie*
+tachen-*.jar
+*.log
+backups/
+results/
+out/
+__pycache__/
+*.pyc
+.env

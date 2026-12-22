@@ -1,0 +1,11 @@
+{
+  "model": "/app0/models/Qwen4-35B-A3B-uncensored-IQ2_XXS-no-ple.gguf",
+  "messages": [
+    {"role": "user", "content": "请用简体中文写一段约300字的随笔，主题是冬天的早晨：街边的早点摊、呼出的白气、远处的公交车。直接写正文，不要标题。"}
+  ],
+  "max_tokens": 320,
+  "temperature": 0,
+  "top_p": 1,
+  "stream": false,
+  "chat_template_kwargs": {"enable_thinking": false}
+}
